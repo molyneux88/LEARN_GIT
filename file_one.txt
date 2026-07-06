@@ -1,3 +1,5 @@
 My first file
 
 New text added to put master ahead of the branch
+
+Added on new_branch
